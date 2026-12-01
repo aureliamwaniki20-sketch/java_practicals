@@ -1,2 +1,4 @@
 # java_practicals
-java practicals and assignments
+This repository contains my Java programming practicals and assignments for the semester
+
+
